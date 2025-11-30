@@ -1,0 +1,23 @@
+# Archivos de configuración sensibles
+.env
+src/config/config.js
+
+# Dependencias
+node_modules/
+
+# Archivos de salida
+output/
+temp/
+resultado.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+token.json
+credentials.json
+auth_url.txt

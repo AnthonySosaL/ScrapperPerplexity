@@ -1,0 +1,42 @@
+{
+"titulo": "Fiestas de Quito: Tradición y alegría",
+"duracion_total": 45,
+"tema_principal": "Las Fiestas de Quito y sus tradiciones más representativas.",
+"hook": {
+"texto": "¿Sabías que Quito celebra su fundación con dos semanas de fiesta, desfiles y música en las calles?",
+"duracion": 3,
+"keyword_visual": "quito ecuador festival"
+},
+"secciones": [
+{
+"orden": 1,
+"texto": "Cada año, desde finales de noviembre hasta el 6 de diciembre, Quito se llena de color para celebrar su fundación española de 1534 con conciertos, desfiles y bailes populares.",
+"duracion": 12,
+"keyword_visual": "quito street parade"
+},
+{
+"orden": 2,
+"texto": "Durante las Fiestas de Quito no faltan las chivas llenas de música, el tradicional canelazo caliente y los juegos como el cuarenta o las carreras de coches de madera en los barrios.",
+"duracion": 10,
+"keyword_visual": "quito chiva party"
+},
+{
+"orden": 3,
+"texto": "También se vive el Desfile de la Confraternidad, serenatas quiteñas en el Centro Histórico y festivales gastronómicos con hornado, empanadas de viento y otras delicias tradicionales.",
+"duracion": 10,
+"keyword_visual": "quito historic center"
+}
+],
+"cta": {
+"texto": "Si te gustaría vivir las Fiestas de Quito, guarda este video, comparte con quien ame Ecuador y cuéntame en comentarios qué tradición te gustaría experimentar.",
+"duracion": 10,
+"keyword_visual": "quito night celebration"
+},
+"keywords_generales": [
+"quito ecuador festival",
+"fiestas de quito",
+"quito street celebration"
+],
+"categoria": "ciencia",
+"tono": "educativo"
+}

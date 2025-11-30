@@ -1,0 +1,7 @@
+# YouTube Shorts Topics (one per line)
+# Lines starting with # are ignored
+
+Trading strategies for beginners
+Giraffes sleep only 30 minutes per day
+The octopus has three hearts
+Most profitable day trading techniques
